@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <title>Spor</title>
+  <script>
+    // Root forwarder: send the domain root — and any auth token that Supabase
+    // appended in the query or hash — on to the real app under /Life-Tracker/.
+    location.replace('/Life-Tracker/' + location.search + location.hash);
+  </script>
+</head>
+<body>Sender deg videre til Spor…</body>
+</html>
